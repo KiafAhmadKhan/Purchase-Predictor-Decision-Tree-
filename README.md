@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>📱 Smartphone Purchase Predictor (Decision Tree)</h1>
+  <h1>📱  Purchase Predictor (Decision Tree)</h1>
   <p>A supervised Machine Learning classification model built with <b>Scikit-Learn</b> using a <b>Decision Tree Classifier</b> to predict whether a person is likely to purchase a new smartphone based on their <b>Age</b>, <b>Income</b>, and <b>Education Level</b>.</p>
 
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
