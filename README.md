@@ -1,24 +1,57 @@
-###'''you have been tasked to creating a decision tree modelto predict wether a person is likely to purchase,
-### A new smartphone based on there Age,Income and Education level.
-### you are provide a data set containing these attribute amd the target variable indicating weather a person made a purchase or not.'''
-import numpy as np
-from sklearn.tree import DecisionTreeClassifier
-from sklearn.model_selection import train_test_split
-from sklearn.metrics import accuracy_score
-x= np.array([[25,50000,3],[45,90000,4],[30,65000,5],[20,30000,2],[55,120000,5],[20,28000,1],[50,36000,2],[45,56000,4],[36,43000,2]])
-y=np.array([1,0,1,0,1,0,1,0,1])
-x_train,x_test,y_train,y_test= train_test_split(x,y,test_size=0.2,random_state=42)
-model= DecisionTreeClassifier()
-model.fit(x_train,y_train)
-y_pred=model.predict(x_test)
-accuracy= accuracy_score(y_test,y_pred)
-print(accuracy)
-age= float(input('enter your age: '))a
-income= float(input('enter your encome: '))
-education= float(input('enter your education age(1,2,3,4,5): '))
-user_input = np.array([[age,income,education]])
-prediction= model.predict(user_input)
-if prediction[0]==1:
-    print('user is likely to buy a smart phone')
-else:
-    print('''user didn't want to buy a smartphone''')
+<div align="center">
+  <h1>📱 Smartphone Purchase Predictor (Decision Tree)</h1>
+  <p>A supervised Machine Learning classification model built with <b>Scikit-Learn</b> using a <b>Decision Tree Classifier</b> to predict whether a person is likely to purchase a new smartphone based on their <b>Age</b>, <b>Income</b>, and <b>Education Level</b>.</p>
+
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Algorithm-Decision_Tree-10B981?style=for-the-badge" />
+</div>
+
+---
+
+## 🎯 Problem Statement
+
+Build a Decision Tree classification model to predict whether a person will purchase a new smartphone (`1 = Yes`, `0 = No`) based on three attributes:
+- **Age**
+- **Income**
+- **Education Level** (scale of `1` to `5`)
+
+---
+
+## ⚙️ How It Works
+
+1. **Data Preparation:** Stores customer records (`Age`, `Income`, `Education Level`) and purchase outcomes in NumPy arrays.
+2. **Train-Test Split:** Splits the dataset into 80% training and 20% testing sets (`random_state=42`).
+3. **Model Training & Evaluation:** Trains a `DecisionTreeClassifier` on the training data and prints the model's `accuracy_score` on the test set.
+4. **Interactive Prediction:** Takes a new user's age, income, and education level via terminal input and predicts whether they are likely to buy a smartphone.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Language:** Python 3
+- **Libraries:** `numpy`, `scikit-learn` (`DecisionTreeClassifier`, `train_test_split`, `accuracy_score`)
+
+---
+
+## 🚀 Installation & Usage
+
+```bash
+git clone [https://github.com/KiafAhmadKhan/person-is-likely-to-purchase-or-not.git](https://github.com/KiafAhmadKhan/person-is-likely-to-purchase-or-not.git)
+cd person-is-likely-to-purchase-or-not
+pip install numpy scikit-learn
+python main.py
+
+(Replace main.py with your actual .py filename.)
+
+Example Input
+Plaintext
+enter your age: 28
+enter your encome: 60000
+enter your education age(1,2,3,4,5): 4
+user is likely to buy a smart phone
+👨‍💻 Author
+Kaif Ahmad Khan
+
+
